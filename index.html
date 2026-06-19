@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 Outside Van Overnight — build gallery</title>
+<style>
+  :root { --tan:#b08d57; --ink:#1a1a1a; --bg:#f6f4f0; --card:#fff; --line:#e3ddd3; --muted:#6b6359; }
+  *{box-sizing:border-box;} body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 80px;}
+  header.hero{background:linear-gradient(160deg,#2b2b2b,#444);color:#fff;padding:34px 0 30px;border-bottom:4px solid var(--tan);}
+  .hero .wrap{padding-bottom:0;} .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--tan);font-weight:700;}
+  h1{margin:.2em 0 .15em;font-size:30px;line-height:1.15;} .sub{color:#cfc7ba;font-size:15px;}
+  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:42px 0 14px;border-bottom:1px solid var(--line);padding-bottom:8px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;}
+  .card .k{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);} .card .v{font-size:15.5px;font-weight:600;margin-top:3px;}
+  table.spec{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px;}
+  table.spec th{text-align:left;width:34%;vertical-align:top;color:var(--muted);font-weight:600;padding:9px 14px;border-bottom:1px solid var(--line);background:#faf8f4;}
+  table.spec td{padding:9px 14px;border-bottom:1px solid var(--line);} table.spec tr:last-child th,table.spec tr:last-child td{border-bottom:none;}
+  .hls{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;}
+  .hl{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;} .hl h3{margin:.2em 0 .5em;font-size:15px;color:var(--tan);} .hl ul{margin:0;padding-left:18px;} .hl li{margin:.32em 0;font-size:14px;}
+  .galmeta{color:var(--muted);font-size:13px;margin:-6px 0 14px;}
+  .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;}
+  .shot{margin:0;cursor:zoom-in;border-radius:8px;overflow:hidden;background:#ddd;position:relative;}
+  .shot img{width:100%;height:130px;object-fit:cover;display:block;transition:transform .25s;} .shot:hover img{transform:scale(1.05);}
+  .shot figcaption{position:absolute;left:0;right:0;bottom:0;font-size:10.5px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65));padding:14px 8px 5px;opacity:0;transition:opacity .2s;} .shot:hover figcaption{opacity:1;}
+  footer{color:var(--muted);font-size:13px;margin-top:46px;border-top:1px solid var(--line);padding-top:16px;} footer a{color:var(--tan);}
+  #lb{position:fixed;inset:0;background:rgba(0,0,0,.93);display:none;align-items:center;justify-content:center;z-index:50;} #lb.on{display:flex;}
+  #lb img{max-width:92vw;max-height:84vh;object-fit:contain;border-radius:4px;}
+  #lb .cap{position:fixed;bottom:22px;left:0;right:0;text-align:center;color:#eee;font-size:14px;z-index:6;pointer-events:none;}
+  #lb .nav{position:fixed;top:70px;bottom:70px;width:16vw;display:flex;align-items:center;justify-content:center;color:#fff;font-size:40px;cursor:pointer;user-select:none;opacity:.55;z-index:1;} #lb .nav:hover{opacity:1;}
+  #lb #prev{left:0;} #lb #next{right:0;}
+  #lb #close{position:fixed;top:14px;right:20px;width:44px;height:44px;line-height:42px;text-align:center;color:#fff;font-size:30px;cursor:pointer;opacity:.75;z-index:6;} #lb #close:hover{opacity:1;}
+  #lb .count{position:fixed;top:20px;left:22px;color:#bbb;font-size:13px;z-index:6;}
+</style></head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Adventure van build</div>
+  <h1>2026 Outside Van Overnight</h1>
+  <div class="sub">Pop Top &middot; Quad Captain&rsquo;s Seats &middot; 620Ah Lithionics &mdash; Mercedes-Benz Sprinter 2500 AWD diesel</div>
+</div></header>
+<div class="wrap">
+  <h2>Key specs</h2>
+  <div class="grid"><div class="card"><div class="k">Chassis</div><div class="v">Mercedes-Benz Sprinter 2500 AWD &middot; 144&quot; WB</div></div>
+<div class="card"><div class="k">Engine</div><div class="v">4-cyl HO turbodiesel &middot; 208 hp / 332 lb-ft</div></div>
+<div class="card"><div class="k">Transmission</div><div class="v">9G-TRONIC 9-speed automatic</div></div>
+<div class="card"><div class="k">House power</div><div class="v">620 Ah / 7.44 kWh lithium &middot; 3 kW inverter &middot; 80 A alt</div></div>
+<div class="card"><div class="k">Climate</div><div class="v">Hydronic diesel heat + undermount A/C + Maxxair</div></div>
+<div class="card"><div class="k">Water</div><div class="v">20 gal fresh / 22 gal grey</div></div>
+<div class="card"><div class="k">Sleeping</div><div class="v">Pop-top loft + FoldAway Murphy bed (sleeps 4)</div></div>
+<div class="card"><div class="k">Seating</div><div class="v">Quad power heated swivel captain&rsquo;s chairs (DOT 4)</div></div>
+<div class="card"><div class="k">Chassis warranty</div><div class="v">5 yr / 75,000 mi (extended)*</div></div>
+<div class="card"><div class="k">Upfit warranty</div><div class="v">3 yr*</div></div>
+<div class="card"><div class="k">Solar</div><div class="v">140 W rooftop w/ MPPT</div></div>
+<div class="card"><div class="k">Colors</div><div class="v">Selenite Grey Metallic / Silver Grey / Stone Grey</div></div></div>
+  <h2>Full spec sheet</h2>
+  <div class="galmeta">Outside Van &ldquo;Overnight&rdquo; — specs per <a href="https://outsidevan.com/overnight/">outsidevan.com/overnight</a>.</div>
+  <table class="spec"><tr><th>Base</th><td>Mercedes-Benz Sprinter, 144&quot; WB, AWD</td></tr>
+<tr><th>Engine</th><td>4-cyl high-output diesel, 208 hp / 332 lb-ft</td></tr>
+<tr><th>Infotainment</th><td>MBUX, 10.25&quot; touchscreen, CarPlay / Android Auto</td></tr>
+<tr><th>Driver assist</th><td>Active lane-keep, distance, blind-spot; 360&deg; cameras</td></tr>
+<tr><th>DOT seating / sleeping</th><td>4 / 4 (Murphy bed + pop-top)</td></tr>
+<tr><th>House battery</th><td>620 Ah / 7.44 kWh dual lithium-ion</td></tr>
+<tr><th>Inverter / charger</th><td>3000 W</td></tr>
+<tr><th>Alternator charging</th><td>80 A + chassis charger; high-amp 2nd alternator</td></tr>
+<tr><th>Solar</th><td>140 W rooftop w/ MPPT</td></tr>
+<tr><th>Heat / A/C</th><td>Hydronic diesel (cabin + water) / undermount A/C</td></tr>
+<tr><th>Roof fan</th><td>Deluxe Maxxair</td></tr>
+<tr><th>Outlets</th><td>(6) USB-C/USB &middot; (5) 120V &middot; (3) 12V</td></tr>
+<tr><th>Galley</th><td>Premium sink, stainless fridge, removable induction cooktop, microwave</td></tr>
+<tr><th>Furniture</th><td>Overhead cabinetry; FoldAway Murphy bed + Gear Wall; Lagun dinette</td></tr>
+<tr><th>Fresh / grey tanks</th><td>20 gal / 22 gal</td></tr>
+<tr><th>Outdoor shower</th><td>Rear hookup w/ hose holder + magnetic curtain</td></tr>
+<tr><th>Air system</th><td>Compressor, 3 ports, 1-gal tank</td></tr>
+<tr><th>Wheels / tires</th><td>(4) OSV 17&quot; w/ all-terrain</td></tr>
+<tr><th>Awning</th><td>10&rsquo;6&quot; passenger side w/ Alumiguard</td></tr>
+<tr><th>Lighting</th><td>50&quot; light bar, SAE fog, scene + rear floodlights, LED heads</td></tr>
+<tr><th>Roof</th><td>Rack, crossbars, solar bracket, comms passthrough (see CAD)</td></tr>
+<tr><th>Tie-downs</th><td>L-Track package</td></tr>
+<tr><th>External add-ons</th><td>Pack Series Pack Rack w/ rear tire carrier (new 2026)</td></tr>
+<tr><th>Sound</th><td>Alpine upgraded</td></tr>
+<tr><th>Control</th><td>Bluetooth &amp; Wi-Fi (heat / power / lighting)</td></tr>
+<tr><th>Chassis warranty</th><td>5 yr / 75,000 mi (extended)</td></tr>
+<tr><th>Upfit warranty</th><td>3 yr (from delivery date)</td></tr>
+<tr><th>Colors</th><td>Selenite Grey Metallic; Silver Grey; Stone Grey</td></tr></table>
+  <h2>Features &amp; suspension</h2>
+  <div class="hls"><div class="hl"><h3>Exterior &mdash; Metalwork</h3><ul><li>Aluminum driver-side ladder</li><li>Lightbar bracket, roof crossbars, solar bracket</li><li>Rear wing step</li></ul></div>
+<div class="hl"><h3>Exterior &mdash; Lighting</h3><ul><li>50&quot; light bar; SAE fog lights</li><li>Passenger-side scene lights under awning</li><li>Rear roof floodlights</li></ul></div>
+<div class="hl"><h3>Exterior &mdash; Enhancements</h3><ul><li>Retractable running boards (both sides)</li><li>(4) OSV 17&quot; wheels + all-terrain tires</li><li>No-Rub front fender kit; high-amp 2nd alternator</li><li>140W rooftop solar w/ MPPT</li></ul></div>
+<div class="hl"><h3>Interior &mdash; Foundation</h3><ul><li>Insulation, sound dampening, Interweave walls</li><li>Marine-grade vinyl flooring</li><li>Safety package: smoke + CO + extinguisher</li></ul></div>
+<div class="hl"><h3>Interior &mdash; Living</h3><ul><li>Pop-top sleeping, interior + exterior access</li><li>Galley: sink, stainless fridge, induction, microwave</li><li>FoldAway Murphy bed w/ Gear Wall; Lagun dinette</li><li>Rear exterior shower</li></ul></div>
+<div class="hl"><h3>Suspension</h3><ul><li>Fox Factory performance shocks (2026 standard)</li><li>External/reservoir shocks on Baja-style brackets</li><li>Performance Elite tier available</li></ul></div></div>
+  <h2>Walkaround (45)</h2>
+  <div class="galmeta">Click any photo to enlarge; &larr;/&rarr; or swipe to move, &times; or Esc to close.</div>
+  <div class="gal"><figure class="shot"><img loading="lazy" src="images/walkaround/01.jpg" alt="View 01" data-cap="View 01"><figcaption>View 01</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/02.jpg" alt="View 02" data-cap="View 02"><figcaption>View 02</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/03.jpg" alt="View 03" data-cap="View 03"><figcaption>View 03</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/04.jpg" alt="View 04" data-cap="View 04"><figcaption>View 04</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/05.jpg" alt="View 05" data-cap="View 05"><figcaption>View 05</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/06.jpg" alt="View 06" data-cap="View 06"><figcaption>View 06</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/07.jpg" alt="View 07" data-cap="View 07"><figcaption>View 07</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/08.jpg" alt="View 08" data-cap="View 08"><figcaption>View 08</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/09.jpg" alt="View 09" data-cap="View 09"><figcaption>View 09</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/10.jpg" alt="View 10" data-cap="View 10"><figcaption>View 10</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/11.jpg" alt="View 11" data-cap="View 11"><figcaption>View 11</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/12.jpg" alt="View 12" data-cap="View 12"><figcaption>View 12</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/13.jpg" alt="View 13" data-cap="View 13"><figcaption>View 13</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/14.jpg" alt="View 14" data-cap="View 14"><figcaption>View 14</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/15.jpg" alt="View 15" data-cap="View 15"><figcaption>View 15</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/16.jpg" alt="View 16" data-cap="View 16"><figcaption>View 16</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/17.jpg" alt="View 17" data-cap="View 17"><figcaption>View 17</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/18.jpg" alt="View 18" data-cap="View 18"><figcaption>View 18</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/19.jpg" alt="View 19" data-cap="View 19"><figcaption>View 19</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/20.jpg" alt="View 20" data-cap="View 20"><figcaption>View 20</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/21.jpg" alt="View 21" data-cap="View 21"><figcaption>View 21</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/22.jpg" alt="View 22" data-cap="View 22"><figcaption>View 22</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/23.jpg" alt="View 23" data-cap="View 23"><figcaption>View 23</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/24.jpg" alt="View 24" data-cap="View 24"><figcaption>View 24</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/25.jpg" alt="View 25" data-cap="View 25"><figcaption>View 25</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/26.jpg" alt="View 26" data-cap="View 26"><figcaption>View 26</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/27.jpg" alt="View 27" data-cap="View 27"><figcaption>View 27</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/28.jpg" alt="View 28" data-cap="View 28"><figcaption>View 28</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/29.jpg" alt="View 29" data-cap="View 29"><figcaption>View 29</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/30.jpg" alt="View 30" data-cap="View 30"><figcaption>View 30</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/31.jpg" alt="View 31" data-cap="View 31"><figcaption>View 31</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/32.jpg" alt="View 32" data-cap="View 32"><figcaption>View 32</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/33.jpg" alt="View 33" data-cap="View 33"><figcaption>View 33</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/34.jpg" alt="View 34" data-cap="View 34"><figcaption>View 34</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/35.jpg" alt="View 35" data-cap="View 35"><figcaption>View 35</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/36.jpg" alt="View 36" data-cap="View 36"><figcaption>View 36</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/37.jpg" alt="View 37" data-cap="View 37"><figcaption>View 37</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/38.jpg" alt="View 38" data-cap="View 38"><figcaption>View 38</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/39.jpg" alt="View 39" data-cap="View 39"><figcaption>View 39</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/40.jpg" alt="View 40" data-cap="View 40"><figcaption>View 40</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/41.jpg" alt="View 41" data-cap="View 41"><figcaption>View 41</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/42.jpg" alt="View 42" data-cap="View 42"><figcaption>View 42</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/43.jpg" alt="View 43" data-cap="View 43"><figcaption>View 43</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/44.jpg" alt="View 44" data-cap="View 44"><figcaption>View 44</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/walkaround/45.jpg" alt="View 45" data-cap="View 45"><figcaption>View 45</figcaption></figure></div>
+  <h2>Suspension — Fox (3)</h2>
+  <div class="gal"><figure class="shot"><img loading="lazy" src="images/suspension/01_fox-front-coilover.jpg" alt="Fox front coil-over + reservoir" data-cap="Fox front coil-over + reservoir"><figcaption>Fox front coil-over + reservoir</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/suspension/02_fox-rear-shock-reservoir.jpg" alt="Fox rear shock + gas reservoir" data-cap="Fox rear shock + gas reservoir"><figcaption>Fox rear shock + gas reservoir</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/suspension/03_fox-rear-shock.jpg" alt="Fox rear shock" data-cap="Fox rear shock"><figcaption>Fox rear shock</figcaption></figure></div>
+  <h2>Outside Van factory (26)</h2>
+  <div class="galmeta">Manufacturer imagery + the roof CAD schematic.</div>
+  <div class="gal"><figure class="shot"><img loading="lazy" src="images/factory/OVERNIGHT-ROOF-CAD.webp" alt="Roof CAD — rack, solar, crossbars, light bar, pop-top" data-cap="Roof CAD — rack, solar, crossbars, light bar, pop-top"><figcaption>Roof CAD — rack, solar, crossbars, light bar, pop-top</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/Outside-Van-Overnight-Model-PTB.webp" alt="Overnight, pop-tops up (Mt. Hood)" data-cap="Overnight, pop-tops up (Mt. Hood)"><figcaption>Overnight, pop-tops up (Mt. Hood)</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/Overnight_Family_OutsideVan_MtHood_DSC9916_Web.jpg" alt="Overnight at Mt. Hood" data-cap="Overnight at Mt. Hood"><figcaption>Overnight at Mt. Hood</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/Overnight_Family_OutsideVan_Side_DSC9793_Web.webp" alt="Overnight — side profile" data-cap="Overnight — side profile"><figcaption>Overnight — side profile</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/Outside-Van-Overnight-Van-Model-PTB.webp" alt="Overnight model" data-cap="Overnight model"><figcaption>Overnight model</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/OutsideVan_Overnight_PackSeries_FIMaster.webp" alt="Pack Series rack + spare-tire carrier" data-cap="Pack Series rack + spare-tire carrier"><figcaption>Pack Series rack + spare-tire carrier</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/Overnight-GarminSystem-FI.webp" alt="Systems control / Garmin" data-cap="Systems control / Garmin"><figcaption>Systems control / Garmin</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-010.webp" alt="Outside Van — Overnight 010" data-cap="Outside Van — Overnight 010"><figcaption>Outside Van — Overnight 010</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-012.webp" alt="Outside Van — Overnight 012" data-cap="Outside Van — Overnight 012"><figcaption>Outside Van — Overnight 012</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-013.webp" alt="Outside Van — Overnight 013" data-cap="Outside Van — Overnight 013"><figcaption>Outside Van — Overnight 013</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-014.webp" alt="Outside Van — Overnight 014" data-cap="Outside Van — Overnight 014"><figcaption>Outside Van — Overnight 014</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-015.webp" alt="Outside Van — Overnight 015" data-cap="Outside Van — Overnight 015"><figcaption>Outside Van — Overnight 015</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-016.webp" alt="Outside Van — Overnight 016" data-cap="Outside Van — Overnight 016"><figcaption>Outside Van — Overnight 016</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-017.webp" alt="Outside Van — Overnight 017" data-cap="Outside Van — Overnight 017"><figcaption>Outside Van — Overnight 017</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-018.webp" alt="Outside Van — Overnight 018" data-cap="Outside Van — Overnight 018"><figcaption>Outside Van — Overnight 018</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-019.webp" alt="Outside Van — Overnight 019" data-cap="Outside Van — Overnight 019"><figcaption>Outside Van — Overnight 019</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-020.webp" alt="Outside Van — Overnight 020" data-cap="Outside Van — Overnight 020"><figcaption>Outside Van — Overnight 020</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-021.webp" alt="Outside Van — Overnight 021" data-cap="Outside Van — Overnight 021"><figcaption>Outside Van — Overnight 021</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-022.webp" alt="Outside Van — Overnight 022" data-cap="Outside Van — Overnight 022"><figcaption>Outside Van — Overnight 022</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-023.webp" alt="Outside Van — Overnight 023" data-cap="Outside Van — Overnight 023"><figcaption>Outside Van — Overnight 023</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-024.webp" alt="Outside Van — Overnight 024" data-cap="Outside Van — Overnight 024"><figcaption>Outside Van — Overnight 024</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-025.webp" alt="Outside Van — Overnight 025" data-cap="Outside Van — Overnight 025"><figcaption>Outside Van — Overnight 025</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-026.webp" alt="Outside Van — Overnight 026" data-cap="Outside Van — Overnight 026"><figcaption>Outside Van — Overnight 026</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-027.webp" alt="Outside Van — Overnight 027" data-cap="Outside Van — Overnight 027"><figcaption>Outside Van — Overnight 027</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-028.webp" alt="Outside Van — Overnight 028" data-cap="Outside Van — Overnight 028"><figcaption>Outside Van — Overnight 028</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="images/factory/overnight-047-ptb.webp" alt="Outside Van — Overnight 047" data-cap="Outside Van — Overnight 047"><figcaption>Outside Van — Overnight 047</figcaption></figure></div>
+  <footer>2026 Outside Van Overnight — personal build gallery. Specs &amp; factory imagery from <a href="https://outsidevan.com/overnight/">outsidevan.com</a>.</footer>
+</div>
+<div id="lb">
+  <div class="count" id="count"></div><span id="close" title="Close (Esc)">&times;</span>
+  <div class="nav" id="prev" title="Previous">&#8249;</div><img id="lbimg" src="" alt="">
+  <div class="nav" id="next" title="Next">&#8250;</div><div class="cap" id="lbcap"></div>
+</div>
+<script>
+  const shots=Array.from(document.querySelectorAll('.shot img'));
+  const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap'),count=document.getElementById('count');
+  let i=0;
+  function show(n){i=(n+shots.length)%shots.length;const s=shots[i];lbimg.src=s.src;lbcap.textContent=s.dataset.cap;count.textContent=(i+1)+' / '+shots.length;}
+  function openAt(n){show(n);lb.classList.add('on');} function close(){lb.classList.remove('on');lbimg.src='';}
+  shots.forEach((s,n)=>s.addEventListener('click',()=>openAt(n)));
+  document.getElementById('close').addEventListener('click',e=>{e.stopPropagation();close();});
+  document.getElementById('next').addEventListener('click',e=>{e.stopPropagation();show(i+1);});
+  document.getElementById('prev').addEventListener('click',e=>{e.stopPropagation();show(i-1);});
+  lbimg.addEventListener('click',e=>e.stopPropagation()); lb.addEventListener('click',close);
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();else if(e.key==='ArrowRight')show(i+1);else if(e.key==='ArrowLeft')show(i-1);});
+  let x0=null;lb.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+  lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));x0=null;});
+</script>
+</body></html>
